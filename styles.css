@@ -1,15 +1,15 @@
 /* General styling */
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
-    color: #333333;
+    font-family: "Lexend", sans-serif;
+    background-color: #abc7f8;
+    color: #04204c;
     margin: 0;
     padding: 0;
 }
 
 /* Header */
 header {
-    background-color: #ffffff;
+    background-color: #c6d6f1;
     padding: 25px;
 }
 
@@ -24,53 +24,68 @@ header {
     width: 140px;
     height: 140px;
     border-radius: 50%;
-    border: 3px solid #2c3e50;
+    border: 3px dashed #1b3563;
 }
 
 #myAddress {
-
+    font-style: normal;
+    line-height: 200%;
 }
 
 #myAddress h2 {
-
+    color: #47556d;
+    margin-bottom: 3%;
 }
 
 /* Navigation */
 .main-navigation {
-
+    text-align: center;
+    font-size: 15pt;
 }
 
 .main-navigation a {
-
+    color: #3b75cc;
+    text-decoration: underline wavy #4a648a 2px;
+    margin: 30pt;
+    font-weight: bold;
+    transition: color 1s, font-size 1s;
 }
 
 .main-navigation a:hover {
-
+    color: #314464;
+    font-size: 20pt;
 }
 
 /* Main content */
 main {
-
+    width: 80%;
+    margin: 30px auto;
 }
 
 /* Sections */
 section {
-
+    background-color: #9cbfff;
+    padding: 3%;
+    margin-bottom: 5%;
+    border-radius: 6px;
+    border-left: 4px solid #34517c;
 }
 
 /* Section headings */
 .highlighted {
-
+    color: #1e4b94;
+    border-bottom: 3px solid #24529c;
+    margin-bottom: 3%;
 }
 
 /* Lists */
 ul {
-
+    line-height: 200%;
 }
 
 /* Tables */
 table, td, th {
-    border: 1px solid #a0a0a0;
+    border: 1px solid #133c7e;
     border-collapse: collapse;
     margin-left: 40px;
     padding: 8px;
@@ -78,5 +93,17 @@ table, td, th {
 
 /* Footer */
 footer {
-
+    background-color: #8eb6f5;
+    color: #2c3d5a;
+    text-align: center;
+    padding: 5px;
+    margin-top: 10px;
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    border-left: 5px solid #082c66;
+}
+footer a {
+    color: #9d52b2;
 }
